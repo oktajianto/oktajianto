@@ -131,6 +131,8 @@ Here are some ideas to get you started:
 ### Portfolio
 
 **Website**
+- [parceloka.com](https://parceloka.com)
+- [penatarenov.com](https://www.penatarenov.com)
 - [xionco.com](https://www.xionco.com)
 - [smartcpns.id](https://www.smartcpns.id)
 - [bimbelnestacademy.com](https://bimbelnestacademy.com)
