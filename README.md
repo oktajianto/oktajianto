@@ -46,6 +46,7 @@ Here are some ideas to get you started:
 
 | Periode | Perusahaan | Peran |
 |---|---|---|
+| November 2026 – Sekarang | **Parceloka** | Full-stack Developer *(Part time)* |
 | Oktober 2026 – Sekarang | **PT Serenade Penata Indonesia** | Full-stack Developer *(Full time)* |
 | 2025 – August 2026 | **PT Halim Inti Gahara** | Full-stack Developer *(Full time)* |
 | 2024 – Sekarang | **Nest Academy** | Full-stack Developer *(Part time)* |
